@@ -63,7 +63,7 @@
     "@types/node": "^22.0.0",
     "@vitest/coverage-v8": "^5.0.0",
     "clean-publish": "^5.2.2",
-    "commitizen": "^4.3.2",
+    "commitizen": "^5.0.0",
     "del-cli": "^8.0.0",
     "nano-staged": "^1.0.2",
     "oxlint": "^1.73.0",
