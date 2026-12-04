@@ -3,7 +3,6 @@
 [![ESM-only package][package]][package-url]
 [![NPM version][npm]][npm-url]
 [![Node version][node]][node-url]
-[![Dependencies status][deps]][deps-url]
 [![Install size][size]][size-url]
 [![Build status][build]][build-url]
 [![Coverage status][coverage]][coverage-url]
@@ -17,10 +16,7 @@
 [node]: https://img.shields.io/node/v/argue-cli.svg
 [node-url]: https://nodejs.org
 
-[deps]: https://img.shields.io/librariesio/release/npm/argue-cli
-[deps-url]: https://libraries.io/npm/argue-cli
-
-[size]: https://packagephobia.com/badge?p=argue-cli
+[size]: https://badgen.net/packagephobia/install/argue-cli
 [size-url]: https://packagephobia.com/result?p=argue-cli
 
 [build]: https://img.shields.io/github/actions/workflow/status/TrigenSoftware/Argue/tests.yml?branch=master
